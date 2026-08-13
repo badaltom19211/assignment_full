@@ -1,0 +1,12 @@
+services:
+  deploycheck:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - deploycheck-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  deploycheck-data:
+
